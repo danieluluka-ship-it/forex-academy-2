@@ -1,0 +1,8 @@
+{
+  "name": "Copy of ForexPro Academy & Simulator",
+  "description": "A comprehensive Forex trading education platform featuring interactive lessons, a real-time paper trading simulator, market analysis tools, and an AI-powered tutor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
